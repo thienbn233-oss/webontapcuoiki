@@ -1,0 +1,6 @@
+{
+  "name": "Exam Challenge - Đấu trường kiến thức",
+  "description": "Trò chơi trắc nghiệm theo môn học với đồng hồ đếm ngược, nhiều mức độ thử thách và bảng xếp hạng trên thiết bị.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
